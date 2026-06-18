@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="einleitung.html" class="md-nav__link">
+      <a href="einfuhrung.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Einleitung
+    1. Einführung
   
 
     
@@ -417,10 +419,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#31-der-aufbau-eines-aspnet-mvc-projekts" class="md-nav__link">
+  <a href="#31-die-struktur-eines-projekts-aspnet-mvc" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.1. Der Aufbau eines ASP.NET MVC-Projekts
+        3.1. Die Struktur eines Projekts ASP.NET MVC
       
     </span>
   </a>
@@ -428,10 +430,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#32-standard-url-routing" class="md-nav__link">
+  <a href="#32-das-standard-routing-von-url" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.2. Standard-URL-Routing
+        3.2. Das Standard-Routing von URL
       
     </span>
   </a>
@@ -483,10 +485,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#37-aktion-mit-einem-string-ergebnis" class="md-nav__link">
+  <a href="#37-aktion-mit-einem-ergebnis-vom-typ-string" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.7. Aktion mit einem [string]-Ergebnis
+        3.7. Aktion mit einem Ergebnis vom Typ [string]
       
     </span>
   </a>
@@ -494,10 +496,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#38-aktion-mit-einem-emptyresult-typ" class="md-nav__link">
+  <a href="#38-aktion-mit-einem-ergebnis-vom-typ-emptyresult" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.8. Aktion mit einem [EmptyResult]-Typ
+        3.8. Aktion mit einem Ergebnis vom Typ [EmptyResult]
       
     </span>
   </a>
@@ -538,10 +540,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#312-aktion-mit-dem-ruckgabetyp-void" class="md-nav__link">
+  <a href="#312-aktion-mit-einem-ergebnis-vom-typ-void" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.12. Aktion mit dem Rückgabetyp [void]
+        3.12. Aktion mit einem Ergebnis vom Typ [void]
       
     </span>
   </a>
@@ -571,10 +573,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#315-abrufen-von-elementen-aus-einer-route" class="md-nav__link">
+  <a href="#315-elemente-einer-route-abrufen" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.15. Abrufen von Elementen aus einer Route
+        3.15. Elemente einer Route abrufen
       
     </span>
   </a>
@@ -677,14 +679,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ajaxifizierung-einer-aspnet-mvc-anwendung.html" class="md-nav__link">
+      <a href="ajax-umstellung-einer-anwendung-aspnet-mvc.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Ajaxifizierung einer ASP.NET-MVC-Anwendung
+    7. Ajax-Umstellung einer Anwendung ASP.NET MVC
   
 
     
@@ -825,49 +827,49 @@
   
 
 
-<p><a id="refheading58022676630786"></a></p>
+<p><span id="refheading58022676630786" name="refheading58022676630786" class="odt-bookmark-anchor"></span></p>
 <h1 id="3-controller-aktionen-routing">3. <span style="color: #365f91">Controller, Aktionen, Routing</span></h1>
-<p>Betrachten wir die Architektur einer ASP.NET-MVC-Anwendung:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000535000001A54D09B830.png" width="667" height="211" style="display:inline-block; margin:4px;width:17.635cm;height:5.57cm;" class="odt-zoomable" data-zoom-src="images/1000000000000535000001A54D09B830.png" /></td></tr></table>
+<p>Betrachten wir die Architektur einer ASP.NET- und MVC-Anwendung:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000535000001A54D09B830.png" width="667" height="211" style="display:inline-block; margin:4px;width:17.635cm;height:5.57cm;" class="odt-zoomable" data-zoom-src="images/1000000000000535000001A54D09B830.png" /></td></tr></table>
 
-<p>In diesem Kapitel untersuchen wir den Prozess, der die Anfrage [1] an den Controller und die Aktion [2a] weiterleitet, die sie verarbeiten wird – ein Mechanismus, der als Routing bezeichnet wird. Außerdem stellen wir die verschiedenen Antworten [3] vor, die eine Aktion an den Browser zurückgeben kann. Dabei kann es sich um etwas anderes als eine Ansicht <strong>V</strong> [4b] handeln.</p>
-<p><a id="refheading10128914791633"></a></p>
-<h2 id="31-der-aufbau-eines-aspnet-mvc-projekts">3.1. <span style="color: #4f81bd">Der Aufbau eines ASP.NET MVC-Projekts</span></h2>
-<p>Erstellen wir unser erstes ASP.NET MVC-Projekt mit Visual Studio Express 2012. Wir fügen es [1] der im vorherigen Kapitel verwendeten Lösung hinzu:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005D80000021E8F8AD477.png" width="680" height="246" style="display:inline-block; margin:4px;width:17.999cm;height:6.521cm;" class="odt-zoomable" data-zoom-src="images/10000000000005D80000021E8F8AD477.png" /></td></tr></table>
+<p>In diesem Kapitel betrachten wir den Prozess, der die Anfrage [1] zu dem Controller und der Aktion [2a] leitet, die sie verarbeiten werden – ein Mechanismus, der als Routing bezeichnet wird. Außerdem stellen wir die verschiedenen Antworten [3] vor, die eine Aktion an den Browser zurückgeben kann. Dabei kann es sich um etwas anderes als eine <strong>V-Ansicht</strong> [4b] handeln.</p>
+<p><span id="refheading10128914791633" name="refheading10128914791633" class="odt-bookmark-anchor"></span></p>
+<h2 id="31-die-struktur-eines-projekts-aspnet-mvc">3.1. <span style="color: #4f81bd">Die Struktur eines Projekts ASP.NET MVC</span></h2>
+<p>Erstellen wir ein erstes Projekt ASP.NET MVC mit Visual Studio Express 2012. Wir fügen es [1] der im vorherigen Kapitel verwendeten Lösung hinzu:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005D80000021E8F8AD477.png" width="680" height="246" style="display:inline-block; margin:4px;width:17.999cm;height:6.519cm;" class="odt-zoomable" data-zoom-src="images/10000000000005D80000021E8F8AD477.png" /></td></tr></table>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000515000002D013AB9480.png" width="651" height="360" style="display:inline-block; margin:4px;width:17.212cm;height:9.525cm;" class="odt-zoomable" data-zoom-src="images/1000000000000515000002D013AB9480.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000515000002D013AB9480.png" width="651" height="360" style="display:inline-block; margin:4px;width:17.212cm;height:9.525cm;" class="odt-zoomable" data-zoom-src="images/1000000000000515000002D013AB9480.png" /></td></tr></table>
 
 <ul>
-  <li>in [2] den Namen des neuen Projekts;
+  <li>in [2], den Namen des neuen Projekts;
   </li>
-  <li>in [3, 4] wählen wir ein einfaches ASP.NET MVC-Projekt. Diese Vorlage stellt uns eine leere Webanwendung zur Verfügung, die dennoch alle Ressourcen (DLLs, JavaScript-Bibliotheken usw.) enthält, die für den Einstieg erforderlich sind.
+  <li>als [3, 4] wählen wir ein Basisprojekt ASP.NET MVC aus. Diese Vorlage stellt uns eine leere Webanwendung zur Verfügung, die jedoch alle Ressourcen (DLL, JavaScript-Bibliotheken usw.) enthält, die wir für die Arbeit benötigen.
   </li>
 </ul>
 
-<p>Das resultierende Projekt wird in [5] angezeigt. Wir machen es [6] zum Startprojekt „<a id="projet-de-demarrage"></a> “ der Lösung:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000356000003396474F365.png" width="427" height="412" style="display:inline-block; margin:4px;width:11.298cm;height:10.913cm;" class="odt-zoomable" data-zoom-src="images/1000000000000356000003396474F365.png" /></td></tr></table>
+<p>Das resultierende Projekt wird in [5] dargestellt. Wir machen daraus [6] das<span id="projet-de-demarrage" name="projet-de-demarrage" class="odt-bookmark-anchor"></span> Startprojekt der Lösung:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000356000003396474F365.png" width="427" height="413" style="display:inline-block; margin:4px;width:11.298cm;height:10.915cm;" class="odt-zoomable" data-zoom-src="images/1000000000000356000003396474F365.png" /></td></tr></table>
 
-<p>Beachten Sie die folgenden Punkte in [5]:</p>
+<p>In [5] sind folgende Punkte zu beachten:</p>
 <ul>
-  <li>Die Projektarchitektur spiegelt das MVC-Modell wider:
+  <li>Die Projektarchitektur spiegelt das Modell wider: 
   </li>
-  <li>C-Controller werden im Ordner [Controllers] abgelegt,
+  <li>Die <b>C-Controller </b>werden im Ordner [Controllers] abgelegt,
   </li>
-  <li>M-Datenmodelle werden im Ordner [Models] abgelegt,
+  <li>die <b>M-Datenmodelle </b>werden im Ordner [Models] abgelegt,
   </li>
-  <li>V-Ansichten werden im Ordner [Views] abgelegt,
+  <li>die <b>V</b>-Ansichten werden im Ordner [Views] abgelegt,
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005A4000002293447BEB9.png" width="680" height="261" style="display:inline-block; margin:4px;width:17.999cm;height:6.893cm;" class="odt-zoomable" data-zoom-src="images/10000000000005A4000002293447BEB9.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005A4000002293447BEB9.png" width="680" height="261" style="display:inline-block; margin:4px;width:17.999cm;height:6.893cm;" class="odt-zoomable" data-zoom-src="images/10000000000005A4000002293447BEB9.png" /></td></tr></table>
 
 <ul>
-  <li>In [1] ist die Datei [Site.css] die Standard-CSS-Datei der Anwendung;
+  <li>in [1] ist die Datei [Site.css] die Standarddatei der Anwendung;
   </li>
-  <li>in [2] stehen eine Reihe von JavaScript-Bibliotheken zur Verfügung;
+  <li>in [2] stehen uns eine Reihe von JavaScript-Bibliotheken zur Verfügung;
   </li>
-  <li>in [3] gibt es drei spezifische Ansichten: <b>_ViewStart, _Layout und Error</b>.
+  <li>In [3] finden sich drei spezielle Ansichten: <b>_ViewStart, _Layout und Error</b>.
   </li>
 </ul>
 
@@ -878,17 +880,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
 <ul>
-  <li><span style="color: #000000">Zeile 1: Das Zeichen @ markiert den Beginn eines C#-Blocks innerhalb der Ansicht. Tatsächlich kann C#-Code in eine Ansicht eingebunden werden;</span>
+  <li><span style="color: #000000">Zeile 1: Das Zeichen @ kündigt eine C#-Sequenz in der Ansicht an. Tatsächlich kann man C#-Code in eine Ansicht einbinden;</span>
   </li>
-  <li><span style="color: #000000">Zeile 2: definiert eine Layout-Variable, die die übergeordnete Ansicht für alle Ansichten festlegt. Sie entspricht der Master-Seite im klassischen ASP.NET-Framework.</span>
+  <li><span style="color: #000000">Zeile 2: Definiert eine Variable </span><i><span style="color: #000000">Layout</span></i><span style="color: #000000">, die die übergeordnete Ansicht aller Ansichten festlegt. Sie entspricht der Master-Seite des klassischen ASP.NET-Frameworks.</span>
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<p>Die Datei [<a id="layout"></a> _Layout ] sieht wie folgt aus:</p>
-<p><span style="color: #000000"> </span></p>
+<p>Die Datei „[_Layout]“<span id="layout" name="layout" class="odt-bookmark-anchor"></span> sieht wie folgt aus:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;!</span><span style="color:#800000">DOCTYPE</span><span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -901,16 +900,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">head</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">body</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    @RenderBody()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">Scripts</span><span style="color:#000000">.Render(</span><span style="color:#a31515">&quot;~/bundles/jquery&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @RenderSection(</span><span style="color:#a31515">&quot;scripts&quot;</span><span style="color:#000000">, required: </span><span style="color:#0000ff">false</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">body</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Wenn eine Ansicht aus dem Ordner [Views] gerendert wird, wird ihr Hauptteil durch Zeile 11 oben gerendert. Das bedeutet, dass die Ansicht die Tags &lt;html&gt;, &lt;head&gt; und &lt;body&gt; nicht enthalten muss. Diese werden von der obigen Datei bereitgestellt. Im Moment ist diese Datei noch recht kryptisch. Vereinfachen wir sie:</span></p>
-<p><span style="color: #000000"> </span></p>
+<p><span style="color: #000000">Wenn eine Ansicht aus dem Ordner „[Views]“ gerendert wird, wird ihr Hauptteil durch die obige Zeile 11 gerendert. Das bedeutet, dass die Ansicht die Tags &lt;html&gt;, &lt;head&gt; und &lt;body&gt; nicht enthalten muss. Diese werden von der oben genannten Datei bereitgestellt. Diese ist derzeit noch recht undurchsichtig. Vereinfachen wir sie:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;!</span><span style="color:#800000">DOCTYPE</span><span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -926,7 +923,6 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
 <ul>
   <li><span style="color: #000000">Zeile 6: der für alle Ansichten gemeinsame Titel;</span>
   </li>
@@ -936,25 +932,24 @@
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">   </span></p>
-<p><img src="images/10000000000000960000003AABB03712.png" width="150" height="58" style="width:3.971cm;height:1.535cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000960000003AABB03712.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000960000003AABB03712.png" width="150" height="58" style="display:inline-block; margin:4px;width:3.971cm;height:1.529cm;" class="odt-zoomable" data-zoom-src="images/10000000000000960000003AABB03712.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
 <ul>
-  <li><span style="color: #000000">[Web.config] ist die Konfigurationsdatei der Webanwendung. Sie ist komplex. Sie müssen sie anpassen, wenn Sie das [Spring.net]-Framework in einer mehrschichtigen Architektur verwenden.</span>
+  <li><span style="color: #000000">[Web.config] ist die Konfigurationsdatei der Webanwendung. Sie ist komplex. Sie muss geändert werden, wenn das Framework [Spring.net] in einer mehrschichtigen Architektur verwendet wird.</span>
   </li>
-  <li><span style="color: #000000">[Global.asax] enthält den Code, der beim Start der Anwendung ausgeführt wird. Im Allgemeinen nutzt dieser Code die verschiedenen Konfigurationsdateien der Anwendung, einschließlich [Web.config].</span>
+  <li><span style="color: #000000">[Global.asax] enthält den Code, der beim Start der Anwendung ausgeführt wird. Im Allgemeinen greift dieser Code auf die verschiedenen Konfigurationsdateien der Anwendung zurück, darunter [Web.config].</span>
   </li>
 </ul>
-<p><a id="refheading58024676630786"></a></p>
-<h2 id="32-standard-url-routing">3.2. <span style="color: #4f81bd">Standard-URL-Routing</span></h2>
-<p><span style="color: #000000">Der Code in [Global.asax] lautet derzeit wie folgt:</span></p>
-<p><span style="color: #000000"> </span></p>
+
+<p><span id="refheading58024676630786" name="refheading58024676630786" class="odt-bookmark-anchor"></span></p>
+<h2 id="32-das-standard-routing-von-url">3.2. <span style="color: #000000">Das Standard-Routing von URL</span></h2>
+<p><span style="color: #000000">Der Code von [Global.asax] lautet derzeit wie folgt:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Http;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Optimization;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Routing;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
@@ -968,30 +963,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
 <ul>
-  <li><span style="color: #000000">Zeile 6: der </span><i><span style="color: #000000">Klassen-Namespace</span></i><span style="color: #000000">. Er leitet sich direkt vom Projektnamen ab und ist in den Projekteigenschaften aufgeführt:</span>
+  <li><span style="color: #000000">Zeile 6, das </span><i><span style="color: #000000">namespace </span></i><span style="color: #000000">der Klasse. Es stammt direkt aus dem Projektnamen und ist in den Projekteigenschaften enthalten:</span>
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000"> </span></p>
-<p><img src="images/100000000000021E0000026DA93E2986.png" width="379" height="435" style="width:10.04cm;height:11.502cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021E0000026DA93E2986.png" /></p>
-<p><span style="color: #000000"> </span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004210000006F383712A7.png" width="529" height="56" style="display:inline-block; margin:4px;width:13.984cm;height:1.469cm;" class="odt-zoomable" data-zoom-src="images/10000000000004210000006F383712A7.png" /></td></tr></table>
+<p><img src="images/100000000000021E0000026DA93E2986.png" width="379" height="435" style="width:10.04cm;height:11.501cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021E0000026DA93E2986.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004210000006F383712A7.png" width="529" height="56" style="display:inline-block; margin:4px;width:13.984cm;height:1.469cm;" class="odt-zoomable" data-zoom-src="images/10000000000004210000006F383712A7.png" /></td></tr></table>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Wir legen [1] als Standard-Namespace fest. Dieser wird dann standardmäßig für alle Klassen verwendet, die im Projekt erstellt werden.</span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Kehren wir zum Code in [Global.asax] zurück:</span></p>
-<p><span style="color: #000000"> </span></p>
+<p><span style="color: #000000">Wir legen in [1] den Standard-Namensraum fest. Dieser wird dann standardmäßig für alle Klassen verwendet, die im Projekt erstellt werden.</span></p>
+<p><span style="color: #000000">Kehren wir zum Code von [Global.asax] zurück:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Http;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Optimization;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Routing;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
@@ -1005,7 +992,6 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
 <ul>
   <li><span style="color: #000000">Zeile 9: Die Klasse [MvcApplication] leitet sich von der Klasse [HttpApplication] ab. Der Name [MvcApplication] kann geändert werden;</span>
   </li>
@@ -1013,14 +999,12 @@
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Der Code für [Application_Start] lautet derzeit wie folgt:</span></p>
-<p><span style="color: #000000"> </span></p>
+<p><span style="color: #000000">Der Code von [Application_Start] lautet derzeit wie folgt:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">protected</span><span style="color:#000000"> </span><span style="color:#0000ff">void</span><span style="color:#000000"> Application_Start()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#2b91af">AreaRegistration</span><span style="color:#000000">.RegisterAllAreas();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#2b91af">WebApiConfig</span><span style="color:#000000">.Register(</span><span style="color:#2b91af">GlobalConfiguration</span><span style="color:#000000">.Configuration);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#2b91af">FilterConfig</span><span style="color:#000000">.RegisterGlobalFilters(</span><span style="color:#2b91af">GlobalFilters</span><span style="color:#000000">.Filters);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#2b91af">RouteConfig</span><span style="color:#000000">.RegisterRoutes(</span><span style="color:#2b91af">RouteTable</span><span style="color:#000000">.Routes);</span></span></span>
@@ -1028,23 +1012,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Im Moment müssen Sie diesen Code noch nicht vollständig verstehen. Die Zeilen 5–8 definieren die von der Webanwendung akzeptierten Routen. Kehren wir zur Architektur einer ASP.NET MVC-Anwendung zurück:</span></p>
-<p><span style="color: #000000"> </span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000546000001A892AB2DCF.png" width="675" height="212" style="display:inline-block; margin:4px;width:17.859cm;height:5.609cm;" class="odt-zoomable" data-zoom-src="images/1000000000000546000001A892AB2DCF.png" /></td></tr></table>
+<p><span style="color: #000000">Im Moment müssen wir diesen Code noch nicht vollständig verstehen. Die Zeilen 5–8 definieren die von der Webanwendung akzeptierten Routen. Kehren wir zur Architektur einer ASP.NET-MVC-Anwendung zurück:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000546000001A892AB2DCF.png" width="675" height="212" style="display:inline-block; margin:4px;width:17.859cm;height:5.609cm;" class="odt-zoomable" data-zoom-src="images/1000000000000546000001A892AB2DCF.png" /></td></tr></table>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Wir haben erklärt, dass der [Front Controller] eine URL an die Aktion weiterleiten muss, die für deren Verarbeitung zuständig ist. Eine Route wird verwendet, um ein URL-Muster mit einer Aktion zu verknüpfen. Diese Routen werden im Ordner [App_Start] des Projekts durch die Klassen [WebApiConfig, FilterConfig, RouteConfig, BundleConfig] definiert:</span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">  </span></p>
-<p><img src="images/10000000000000A90000005B0B6C09C4.png" width="118" height="64" style="width:3.129cm;height:1.685cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000A90000005B0B6C09C4.png" /></p>
-<p><span style="color: #000000">Im Moment interessiert uns nur die Klasse [RouteConfig]:</span></p>
-<p><span style="color: #000000"> </span></p>
+<p><span style="color: #000000">Wir haben bereits erläutert, dass [Front Controller] eine URL an die Aktion weiterleiten muss, die für deren Verarbeitung zuständig ist. Eine Route dient dazu, eine Verbindung zwischen einem URL-Modell und einer Aktion herzustellen. Diese Routen werden im Ordner [App_Start] des Projekts durch die Klassen [WebApiConfig, FilterConfig, RouteConfig, BundleConfig] definiert:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A90000005B0B6C09C4.png" width="118" height="63" style="display:inline-block; margin:4px;width:3.129cm;height:1.679cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A90000005B0B6C09C4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p><span style="color: #000000">Derzeit interessiert uns nur die Klasse [RouteConfig]:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Routing;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">RouteConfig</span></span></span>
@@ -1052,7 +1030,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">static</span><span style="color:#000000"> </span><span style="color:#0000ff">void</span><span style="color:#000000"> RegisterRoutes(</span><span style="color:#2b91af">RouteCollection</span><span style="color:#000000"> routes)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      routes.IgnoreRoute(</span><span style="color:#a31515">&quot;{resource}.axd/{*pathInfo}&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      routes.MapRoute(</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          name: </span><span style="color:#a31515">&quot;Default&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          url: </span><span style="color:#a31515">&quot;{controller}/{action}/{id}&quot;</span><span style="color:#000000">,</span></span></span>
@@ -1063,60 +1041,58 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Die Zeilen 12–16 definieren das Format der von der Anwendung akzeptierten URLs. Dies wird als </span><strong><span style="color: #000000">Route</span></strong><span style="color: #000000"> bezeichnet. Es kann mehrere mögliche Routen geben (= mehrere mögliche URL-Muster). Sie unterscheiden sich voneinander durch ihren Namen (Zeile 13). Das Format der URLs der Route wird in Zeile 14 definiert. Hier besteht die URL aus drei Komponenten:</span></p>
-<p><span style="color: #000000"> </span></p>
+<p><span style="color: #000000">Die Zeilen 12–16 definieren das Format der von der Anwendung akzeptierten URL-Dateien. Dies wird als </span><strong><span style="color: #000000">„Route“</span></strong><span style="color: #000000"> bezeichnet. Es kann mehrere mögliche Routen geben (= mehrere mögliche URL-Vorlagen). Sie unterscheiden sich voneinander durch ihren Namen (Zeile 13). Das Format der URL der Route wird in Zeile 14 definiert. Hier besteht die URL aus drei Komponenten:</span></p>
 <ul>
-  <li><b><span style="color: #000000">{controller}</span></b><span style="color: #000000">: der Name einer von [Controller] abgeleiteten Klasse. Diese wird im Ordner [Controllers] des Projekts gesucht. Gemäß Konvention ist bei der URL /X/Y/Z die Klasse </span><b><span style="color: #000000">XController</span></b><span style="color: #000000"> für die Verarbeitung dieser URL zuständig. Das Suffix </span><b><span style="color: #000000">Controller </span></b><span style="color: #000000">wird dem Namen des in der URL enthaltenen Controllers hinzugefügt;</span>
+  <li><b><span style="color: #000000">{controller}</span></b><span style="color: #000000">: der Name einer von [Controller] abgeleiteten Klasse. Diese wird im Ordner [Controllers] des Projekts gesucht. Gemäß Konvention gilt: Wenn die URL /X/Y/Z lautet, ist die Klasse </span><b><span style="color: #000000">XController</span></b><span style="color: #000000"> für die Verarbeitung dieser URL zuständig. Das Suffix </span><b><span style="color: #000000">„Controller“ </span></b><span style="color: #000000">wird an den Namen des Controllers im URL angehängt;</span>
   </li>
-  <li><span style="color: #000000">{</span><b><span style="color: #000000">action</span></b><span style="color: #000000">}: der Name einer Methode in dem oben angegebenen Controller. Diese Methode empfängt die mit der URL übermittelten Parameter und verarbeitet sie. Diese Methode kann verschiedene Ergebnisse zurückgeben:</span>
+  <li><span style="color: #000000">{</span><b><span style="color: #000000">action</span></b><span style="color: #000000">}: der Name einer Methode in dem oben genannten Controller. Diese Methode empfängt die mit dem URL übermittelten Parameter und verarbeitet sie. Diese Methode kann verschiedene Ergebnisse zurückgeben:</span>
     <ul>
-      <li><b><span style="color: #000000">void</span></b><span style="color: #000000">: Die Aktion erstellt die Antwort an den Browser des Clients selbst</span>
+      <li><b><span style="color: #000000">void</span></b><span style="color: #000000">: Die Aktion erstellt selbst die Antwort an den Client-Browser</span>
       </li>
       <li><b><span style="color: #000000">String</span></b><span style="color: #000000">: Die Aktion gibt eine Zeichenkette an den Client zurück;</span>
       </li>
       <li><b><span style="color: #000000">ViewResult</span></b><span style="color: #000000">: gibt eine Ansicht an den Client zurück;</span>
       </li>
-      <li><b><span style="color: #000000">PartialViewResult</span></b><span style="color: #000000">: gibt eine partielle Ansicht zurück;</span>
+      <li><b><span style="color: #000000">PartialViewResult</span></b><span style="color: #000000">: gibt eine Teilansicht zurück;</span>
       </li>
       <li><b><span style="color: #000000">EmptyResult</span></b><span style="color: #000000">: Eine leere Antwort wird an den Client gesendet;</span>
       </li>
-      <li><b><span style="color: #000000">RedirectResult</span></b><span style="color: #000000">: weist den Client an, zu einer URL umzuleiten</span>
+      <li><b><span style="color: #000000">RedirectResult</span></b><span style="color: #000000">: fordert den Client auf, sich zu einer URL umzuleiten</span>
       </li>
-      <li><b><span style="color: #000000">RedirectToRouteResult</span></b><span style="color: #000000">: wie oben, jedoch wird die URL aus den Routen der Anwendung gebildet;</span>
+      <li><b><span style="color: #000000">RedirectToRouteResult</span></b><span style="color: #000000">: wie oben, jedoch wird die URL aus Routen der Anwendung aufgebaut;</span>
       </li>
-      <li><b><span style="color: #000000">JsonResult</span></b><span style="color: #000000">: sendet eine JSON-Antwort</span>
+      <li><b><span style="color: #000000">JsonResult</span></b><span style="color: #000000">: sendet eine Antwort JSON</span>
       </li>
-      <li><b><span style="color: #000000">JavaScriptResult</span></b><span style="color: #000000">: gibt JavaScript-Code an den Client zurück;</span>
+      <li><b><span style="color: #000000">JavaScriptResult</span></b><span style="color: #000000">: gibt einen JavaScript-Code an den Client zurück;</span>
       </li>
-      <li><b><span style="color: #000000">ContentResult</span></b><span style="color: #000000">: gibt einen HTML-Stream an den Client zurück, ohne eine Ansicht zu durchlaufen;</span>
+      <li><b><span style="color: #000000">ContentResult</span></b><span style="color: #000000">: sendet einen Datenstrom HTML an den Client, ohne eine Ansicht zu durchlaufen;</span>
       </li>
-      <li><b><span style="color: #000000">FileContentResult</span></b><span style="color: #000000">: gibt eine Datei an den Client zurück;</span>
+      <li><b><span style="color: #000000">FileContentResult</span></b><span style="color: #000000">: sendet eine Datei an den Client zurück;</span>
       </li>
-      <li><b><span style="color: #000000">FileStreamResult</span></b><span style="color: #000000">: wie oben, jedoch über eine andere Methode;</span>
+      <li><b><span style="color: #000000">FileStreamResult</span></b><span style="color: #000000">: dasselbe, jedoch auf einem anderen Weg;</span>
       </li>
-      <li><b><span style="color: #000000">FilePathResult</span></b><span style="color: #000000">: ...</span>
+      <li><b><span style="color: #000000">FilePathResult</span></b><span style="color: #000000">: …</span>
       </li>
     </ul>
   </li>
-  <li><b><span style="color: #000000">{id}</span></b><span style="color: #000000">: Ein Parameter, der an die Aktion übergeben wird. Damit dies funktioniert, muss die Aktion über einen Parameter namens </span><b><span style="color: #000000">id</span></b><span style="color: #000000"> verfügen.</span>
+  <li><b><span style="color: #000000">{id}</span></b><span style="color: #000000">: Ein Parameter, der an die Aktion übergeben wird. Dazu muss die Aktion über einen Parameter namens </span><b><span style="color: #000000">„id“</span></b><span style="color: #000000"> verfügen.</span>
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Zeile 15 definiert Standardwerte, wenn die URL nicht das erwartete Format </span><span style="color: #a31515">/{controller}/{action}/{id} </span><span style="color: #000000">aufweist</span><span style="color: #a31515">. </span>Sie gibt auch an, dass der Parameter <strong>{id}</strong> in der URL optional ist. Hier ist eine Liste unvollständiger URLs und der mit den Standardwerten vervollständigten URLs:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>Ursprüngliche URL</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>Vervollständigte URL</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Home/Index</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Do</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Do/Index</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Do/Etwas</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Tun/Etwas</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Tun/Etwas/4</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Tun/Etwas/4</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">/Do/Something/x/y/z</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Nicht zugewiesene URL</div></td></tr></table>
+<p><span style="color: #000000">Zeile 15 definiert Standardwerte für den Fall, dass die URL nicht die erwartete Form </span><span style="color: #a31515">/{controller}/{action}/{id} </span><span style="color: #000000">hat</span><span style="color: #a31515">. </span>Sie gibt außerdem an, dass der Parameter <strong>{id}</strong> in der URL optional ist. Hier ist eine Liste unvollständiger URL sowie die mit den Standardwerten vervollständigte URL:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Ursprüngliches URL</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Ergänzte URL</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Home/Index</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do/Index</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do/Something</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do/Something</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do/Something/4</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do/Something/4</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">/Do/Something/x/y/z</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">URL nicht geroutet</div></td></tr></table>
 
-<p><a id="refheading58026676630786"></a></p>
+<p><span id="refheading58026676630786" name="refheading58026676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="33-erstellen-eines-controllers-und-einer-ersten-aktion">3.3. <span style="color: #4f81bd">Erstellen eines Controllers und einer ersten Aktion</span></h2>
 <p>Erstellen wir einen ersten Controller:</p>
-<p><img src="images/1000000000000359000000A19E6EE445.png" width="544" height="102" style="width:14.392cm;height:2.704cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000359000000A19E6EE445.png" /></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000368000001382C98CD67.png" width="436" height="156" style="display:inline-block; margin:4px;width:11.536cm;height:4.128cm;" class="odt-zoomable" data-zoom-src="images/1000000000000368000001382C98CD67.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000359000000A19E6EE445.png" width="544" height="102" style="display:inline-block; margin:4px;width:14.392cm;height:2.704cm;" class="odt-zoomable" data-zoom-src="images/1000000000000359000000A19E6EE445.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000368000001382C98CD67.png" width="436" height="156" style="display:inline-block; margin:4px;width:11.536cm;height:4.128cm;" class="odt-zoomable" data-zoom-src="images/1000000000000368000001382C98CD67.png" /></td></tr></table>
 
 <ul>
-  <li>Geben Sie in [1] den Namen des Controllers mit dem Suffix [Controller] ein;
+  <li>Geben Sie in [1] den Namen des Controllers mit dem Suffix [Controller] an;
   </li>
-  <li>Erstellen Sie in [2] einen leeren MVC-Controller;
+  <li>in [2] erstellen Sie einen leeren Controller MVC;
   </li>
   <li>in [3] wurde er erstellt.
   </li>
@@ -1129,45 +1105,45 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Linq;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01.Controllers</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">FirstController</span><span style="color:#000000"> : </span><span style="color:#2b91af">Controller</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">//</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// GET: /First/</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ActionResult</span><span style="color:#000000"> Index()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">return</span><span style="color:#000000"> View();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>Zeile 7: Ein Standard<i>-Namespace </i>wurde generiert;
+  <li>Zeile 7: Ein Standard<i>-namespace </i>wurde generiert;
   </li>
   <li>Zeile 9: Die Klasse [FirstController] leitet sich von der Klasse [System.Web.Mvc.Controller] ab;
   </li>
-  <li>Zeilen 14–17: Eine [Index]-Aktion wurde standardmäßig generiert. Sie ist <b>öffentlich</b>. Dies ist wichtig; andernfalls wird sie nicht gefunden. Sie gibt einen [ActionResult]-Typ zurück, bei dem es sich um eine abstrakte Klasse handelt, von der die meisten Ergebnisse abgeleitet sind, die typischerweise von einer Aktion zurückgegeben werden. Dies ist ein „Catch-All“-Typ, der durch Ersetzen durch den tatsächlichen Namen des zurückgegebenen Typs spezifiziert werden kann;
+  <li>Zeilen 14–17: Standardmäßig wurde eine Aktion [Index] generiert. Sie ist <b>öffentlich</b>. Das ist wichtig, da sie sonst nicht gefunden wird. Sie gibt einen Typ [ActionResult] zurück, bei dem es sich um eine abstrakte Klasse handelt, von der die meisten Ergebnisse abgeleitet sind, die eine Aktion üblicherweise zurückgibt. Es handelt sich um einen „Sammeltyp“, den man präzisieren kann, indem man ihn durch den tatsächlichen Namen des zurückgegebenen Typs ersetzt;
   </li>
-  <li>Zeile 16: Die Methode führt keine Aktion aus. Sie gibt lediglich eine Ansicht zurück, d. h. einen [ViewResult]-Typ. Der Name der Ansicht ist nicht angegeben. In diesem Fall durchsucht das Framework den Ordner [Views/First] nach einer Ansicht mit dem gleichen Namen wie die Aktion, in diesem Fall [Index.cshtml].
+  <li>Zeile 16: Die Methode führt keine Aktion aus. Sie gibt lediglich eine Ansicht zurück, also einen Typ [ViewResult]. Der Name der Ansicht ist nicht angegeben. In diesem Fall sucht das Framework im Ordner „[Views / First]“ nach einer Ansicht mit dem Namen der Aktion, also hier: „[Index.cshtml]“.
   </li>
 </ul>
 
-<p>Erstellen wir nun die Ansicht [Index.cshtml]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005820000026E4E43F847.png" width="680" height="300" style="display:inline-block; margin:4px;width:17.999cm;height:7.939cm;" class="odt-zoomable" data-zoom-src="images/10000000000005820000026E4E43F847.png" /></td></tr></table>
+<p>Erstellen wir die Ansicht [Index.cshtml]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005820000026E4E43F847.png" width="680" height="300" style="display:inline-block; margin:4px;width:17.999cm;height:7.939cm;" class="odt-zoomable" data-zoom-src="images/10000000000005820000026E4E43F847.png" /></td></tr></table>
 
 <ul>
-  <li>in [1] klicken Sie mit der rechten Maustaste in den Aktionscode und wählen die Option [Ansicht hinzufügen];
+  <li>In [1] klicken wir mit der rechten Maustaste in den Aktionscode und wählen die Option [Ajouter une vue];
   </li>
-  <li>In [2] schlägt der Assistent eine Ansicht mit dem gleichen Namen wie die Aktion vor. Das ist genau das, was wir hier wollen;
+  <li>Bei [2] schlägt der Assistent eine Ansicht mit dem Namen der Aktion vor. Das ist hier genau das, was wir wollen;
   </li>
-  <li>in [3] wird standardmäßig die Verwendung der Master-Seite [_Layout.cshtml] vorgeschlagen;
+  <li>Bei [3] wird standardmäßig die Verwendung der Masterseite [_Layout.cshtml] vorgeschlagen;
   </li>
-  <li>in [4] erstellt der Assistent nach der Bestätigung die Ansicht in einem Unterordner des Ordners [Views], der nach dem Controller (First) benannt ist.
+  <li>Bei [4] erstellt der Assistent nach der Bestätigung die Ansicht in einem Unterordner des Ordners [Views], der den Namen des Controllers (First) trägt.
   </li>
 </ul>
 
@@ -1176,25 +1152,25 @@
 <span class="odt-code-line"><span class="odt-code-line-content">@{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    ViewBag.Title = </span><span style="color:#a31515">&quot;Index&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">h2</span><span style="color:#0000ff">&gt;</span><span style="color:#000000">Index</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">h2</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
 <ul>
   <li>Zeilen 1–3: C#-Code, der eine Variable definiert;
   </li>
-  <li>Zeile 5: ein HTML-Tag.
+  <li>Zeile 5: ein Tag HTML.
   </li>
 </ul>
 
-<p>Ersetzen Sie den gesamten bisherigen Code durch Folgendes:</p>
+<p>Der gesamte vorherige Code wird durch folgenden ersetzt:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span><span style="color:#000000">Vue [Index]...</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Zusammenfassend:</p>
+<p>Fassen wir zusammen:</p>
 <ul>
-  <li>Wir haben einen <b>C#</b>-Controller namens [First];
+  <li>Wir haben einen <b>C-Controller </b>namens [First];
   </li>
   <li>wir haben eine Aktion namens [Index], die die Anzeige einer Ansicht namens [Index] anfordert;
   </li>
@@ -1210,18 +1186,19 @@
   </li>
 </ul>
 
-<p>Starten wir die Anwendung (STRG-F5). Wir erhalten die folgende Seite:</p>
-<p><img src="images/10000000000001EB00000112B2039E6A.png" width="344" height="192" style="width:9.089cm;height:5.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB00000112B2039E6A.png" /></p>
-<p>In [1] lautete die angeforderte URL <strong>http://localhost:49302</strong>. Es fehlt der Pfad. Wir wissen, dass unser Router URLs in der Form <strong>/{controller}/{action}/{id}</strong> erwartet<strong>.</strong> Da diese Elemente fehlen, werden die Standardwerte verwendet. Die URL lautet nun <strong>http://localhost:49302/Home/Index</strong>. Der [Home]-Controller existiert nicht. Daher wird die URL abgelehnt.</p>
-<p>Versuchen wir nun die URL <strong>http://localhost:49302/First/Index,</strong> indem wir sie direkt in den Browser eingeben:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000028400000136A17562B6.png" width="322" height="155" style="display:inline-block; margin:4px;width:8.52cm;height:4.101cm;" class="odt-zoomable" data-zoom-src="images/100000000000028400000136A17562B6.png" /></td></tr></table>
+<p>Führen wir die Anwendung (CTRL-F5) aus. Wir erhalten die folgende Seite:</p>
+<p>1</p>
+<p><img src="images/10000000000001EB00000112B2039E6A.png" width="344" height="192" style="width:9.089cm;height:5.069cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB00000112B2039E6A.png" /></p>
+<p>Bei [1] lautete die angeforderte Aktion <strong>http://localhost:49302</strong>. Es gibt keinen Pfad. Wir wissen, dass unser Router Aktionen in der Form <strong>/{controller}/{action}/{id} erwartet.</strong> Da diese Elemente fehlen, werden die Standardwerte verwendet. Die URL URL wird zu <strong>http://localhost:49302/Home/Index</strong>. Der Controller [Home] existiert nicht. Daher wird die URL URL abgelehnt.</p>
+<p>Versuchen wir nun, die URL <strong>http://localhost:49302/First/Index</strong> zu testen, indem wir sie direkt in den Browser eingeben:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000028400000136A17562B6.png" width="322" height="155" style="display:inline-block; margin:4px;width:8.52cm;height:4.101cm;" class="odt-zoomable" data-zoom-src="images/100000000000028400000136A17562B6.png" /></td></tr></table>
 
 <p>Die obige Seite wurde durch die Aktion [Index] des Controllers [First] generiert. Die durch diese Aktion generierte Seite ist die Ansicht [Index], deren Code wie folgt lautete:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span><span style="color:#000000">Vue [Index]...</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Sie generiert Teil [1]. Teil [2] stammt hingegen aus der Master-Seite [_Layout], die wir zuvor definiert haben:</p>
+<p>Sie generiert den Teil [1]. Der Teil [2] stammt hingegen von der Master-Seite [_Layout], die wir zuvor definiert haben:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;!</span><span style="color:#800000">DOCTYPE</span><span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1237,8 +1214,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Zeile 9 generierte Abschnitt [2] der Seite. Die Ansicht [Index] erscheint jedoch erst in Zeile 10.</p>
-<p>Wenn wir uns den Quellcode der empfangenen Seite ansehen, können wir feststellen, dass die [Index]-Seite tatsächlich (in Zeile 10 unten) in die [Layout]-Seite eingebunden ist:</p>
+<p>Zeile 9 hat den Teil [2] der Seite generiert. Die Ansicht [Index] kommt hingegen erst in Zeile 10 zum Einsatz.</p>
+<p>Wenn man den Quellcode der empfangenen Seite anzeigt, findet man tatsächlich die Seite [Index] (Zeile 10 unten), die in die Seite [Layout] eingebunden ist:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1263,16 +1240,17 @@
 <a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
 <a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </code></pre></div></td></tr></table></div>
-<p>Probieren wir nun die URL [/First] aus:</p>
-<p><img src="images/10000000000001270000009D2838ADF6.png" width="206" height="110" style="width:5.459cm;height:2.905cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001270000009D2838ADF6.png" /></p>
-<p>Die URL [/First] war unvollständig. Sie wurde mit den Standardwerten der Route vervollständigt und lautete nun [/First/Index]. Wir erhalten daher das gleiche Ergebnis wie zuvor.</p>
-<p><a id="refheading58028676630786"></a></p>
+<p>Versuchen wir es nun mit URL und [/First]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001270000009D2838ADF6.png" width="206" height="110" style="display:inline-block; margin:4px;width:5.459cm;height:2.91cm;" class="odt-zoomable" data-zoom-src="images/10000000000001270000009D2838ADF6.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Die Datei „URL“ und „[/First]“ waren unvollständig. Sie wurden mit den Standardwerten der Route vervollständigt und zu „[/First/Index]“ umbenannt. Wir erhalten somit das gleiche Ergebnis wie zuvor.</p>
+<p><span id="refheading58028676630786" name="refheading58028676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="34-aktion-mit-einem-ergebnis-vom-typ-contentresult-1">3.4. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [ContentResult] – 1</span></h2>
-<p>Erstellen wir eine neue Aktion im [First]-Controller:</p>
+<p>Erstellen wir eine neue Aktion im Controller [First]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Text;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01.Controllers</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">FirstController</span><span style="color:#000000"> : </span><span style="color:#2b91af">Controller</span></span></span>
@@ -1282,7 +1260,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> View();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action01</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion01</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ContentResult</span><span style="color:#000000"> Action01()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> Content(</span><span style="color:#a31515">&quot;&lt;h1&gt;Action [Action01]&lt;/h1&gt;&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;text/plain&quot;</span><span style="color:#000000">, </span><span style="color:#2b91af">Encoding</span><span style="color:#000000">.UTF8);</span></span></span>
@@ -1291,24 +1269,25 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Die neue Aktion ist in den Zeilen 14–18 definiert. Sie gibt einfach eine Zeichenkette mithilfe der [Content]-Methode (Zeile 16) der [Controller]-Klasse (Zeile 6) zurück. Die Parameter der Methode sind:</p>
+<p>Die neue Aktion ist in den Zeilen 14–18 definiert. Sie gibt lediglich eine Zeichenkette mithilfe der Methode [Content] (Zeile 16) der Klasse [Controller] (Zeile 6) zurück. Die Parameter der Methode sind:</p>
 <ol>
-  <li>die Antwortzeichenfolge;
+  <li>die Zeichenkette der Antwort;
   </li>
-  <li>eine Angabe zum Typ des gesendeten Textes: „text/plain“, „text/html“, „text/xml“ usw. Diese Angabe wird als MIME-Typ (<a href="http://fr.wikipedia.org/wiki/Type_MIME"><u><span style="color: #0563c1">http://fr.wikipedia.org/wiki/Type_MIME</span></u></a>) bezeichnet;
+  <li>ein Kennzeichen für die Art des gesendeten Textes: „text/plain“, „text/html“, „text/xml“, … Dieser Indikator wird als Typ MIME (<a href="http://fr.wikipedia.org/wiki/Type_MIME"><u><span style="color: #0563c1">http://fr.wikipedia.org/wiki/Type_MIME</span></u></a>) bezeichnet;
   </li>
-  <li>der dritte Parameter gibt den für den Text verwendeten Kodierungstyp an.
+  <li>Der dritte Parameter dient zur Angabe der für den Text verwendeten Kodierung.
   </li>
 </ol>
 
-<p>Anstatt den abstrakten Typ [ActionResult] zu verwenden, geben unsere Methoden den tatsächlichen Rückgabetyp an (Zeilen 9 und 14).</p>
-<p>Rufen wir die URL [/First/Action01] auf. Wir erhalten die folgende Seite:</p>
-<p><img src="images/10000000000001680000007B99162A37.png" width="252" height="86" style="width:6.669cm;height:2.279cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001680000007B99162A37.png" /></p>
-<p>Sehen wir uns den Quellcode der empfangenen Seite an:</p>
+<p>Anstatt den abstrakten Typ [ActionResult] zu verwenden, geben unsere Methoden den tatsächlich gerenderten Typ an (Zeilen 9 und 14). </p>
+<p>Rufen wir URL [/First/Action01] auf. Wir erhalten die folgende Seite:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001680000007B99162A37.png" width="252" height="86" style="display:inline-block; margin:4px;width:6.669cm;height:2.281cm;" class="odt-zoomable" data-zoom-src="images/10000000000001680000007B99162A37.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Sehen wir uns den Quellcode der erhaltenen Seite an:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>&lt;h1&gt;Action [Action01]&lt;/h1&gt;
 </code></pre></div></td></tr></table></div>
-<p>Der Browser hat nur den von der Aktion gesendeten Text empfangen und sonst nichts. Dieser Modus ist nützlich, wenn Sie Rohdaten vom Webserver ohne das umgebende HTML-Markup anfordern möchten. Beachten Sie oben, dass der Browser den HTML-Tag &lt;h1&gt; nicht interpretiert hat. Um zu verstehen, warum das so ist, schauen wir uns den HTTP-Datenaustausch in Chrome an:</p>
-<p>Der Browser hat die folgenden HTTP-Header gesendet:</p>
+<p>Der Browser hat nur den von der Aktion gesendeten Text empfangen und sonst nichts. Dieser Modus ist interessant, wenn man vom Webserver reine Daten ohne die umgebende HTML-Struktur anfordern möchte. Es ist oben zu beachten, dass der Browser das Tag &lt;h1&gt; nicht interpretiert hat. Um zu verstehen, warum das so ist, schauen wir uns in Chrome den Datenaustausch an:</p>
+<p>Der Browser hat die folgenden Header gesendet:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
 <span class="normal"><a href="#__codelineno-2-2">2</a></span>
 <span class="normal"><a href="#__codelineno-2-3">3</a></span>
@@ -1320,12 +1299,12 @@
 <a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="n">Host</span><span class="p">:</span> <span class="n">localhost</span><span class="p">:</span><span class="mi">49302</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="n">Cache</span><span class="o">-</span><span class="n">Control</span><span class="p">:</span> <span class="nb">max</span><span class="o">-</span><span class="n">age</span><span class="o">=</span><span class="mi">0</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="mi">8</span>
 <a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">Mozilla</span><span class="o">/</span><span class="mf">5.0</span> <span class="p">(</span><span class="n">Windows</span> <span class="n">NT</span> <span class="mf">6.2</span><span class="p">;</span> <span class="n">WOW64</span><span class="p">)</span> <span class="n">AppleWebKit</span><span class="o">/</span><span class="mf">537.36</span> <span class="p">(</span><span class="n">KHTML</span><span class="p">,</span> <span class="n">like</span> <span class="n">Gecko</span><span class="p">)</span> <span class="n">Chrome</span><span class="o">/</span><span class="mf">29.0.1547.76</span> <span class="n">Safari</span><span class="o">/</span><span class="mf">537.36</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span><span class="n">deflate</span><span class="p">,</span><span class="n">sdch</span>
 <a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Language</span><span class="p">:</span> <span class="n">fr</span><span class="o">-</span><span class="n">FR</span><span class="p">,</span><span class="n">fr</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">en</span><span class="o">-</span><span class="n">US</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span><span class="n">en</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.4</span>
 </code></pre></div></td></tr></table></div>
-<p>Der Server antwortete mit den folgenden Headern:</p>
+<p>Der Server hat mit den folgenden Headern geantwortet:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
@@ -1351,22 +1330,23 @@
 <a id="__codelineno-3-12" name="__codelineno-3-12"></a>Content-Length: 141
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 3: Legt den Dokumenttyp fest. Wir sehen die in der Methode [Action01] festgelegten Attribute. Da dem Browser mitgeteilt wurde, dass das Dokument vom Typ „text/plain“ und nicht „text/html“ war, hat er das im empfangenen Dokument enthaltene &lt;h1&gt;-Tag nicht interpretiert.
+  <li>Zeile 3: Legt die Art des Dokuments fest. Hier finden wir die in der Methode [Action01] festgelegten Attribute wieder. Da dem Browser mitgeteilt wurde, dass das Dokument vom Typ „text/plain“ und nicht „text/html“ sei, hat er das im empfangenen Dokument enthaltene h1-Tag nicht interpretiert.
   </li>
 </ul>
-<p><a id="refheading58030676630786"></a></p>
+
+<p><span id="refheading58030676630786" name="refheading58030676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="35-aktion-mit-einem-ergebnis-vom-typ-contentresult-2">3.5. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [ContentResult] – 2</span></h2>
 <p>Betrachten wir nun die folgende dritte Aktion:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Text;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01.Controllers</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">FirstController</span><span style="color:#000000"> : </span><span style="color:#2b91af">Controller</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action02</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion02</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ContentResult</span><span style="color:#000000"> Action02()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">string</span><span style="color:#000000"> data = </span><span style="color:#a31515">&quot;&lt;action&gt;&lt;name&gt;Action02&lt;/name&gt;&lt;description&gt;renvoie un texte XML&lt;/description&gt;&lt;/action&gt;&quot;</span><span style="color:#000000">;</span></span></span>
@@ -1377,15 +1357,16 @@
 </code></pre></div>
 
 <ul>
-  <li>Zeile 12: Wir definieren einen XML-Text;
+  <li>Zeile 12: Es wird ein Text vom Typ XML definiert;
   </li>
-  <li>Zeile 13: Wir senden ihn an den Browser und geben dabei an, dass es sich um XML mit dem MIME-Typ „text/xml“ handelt.
+  <li>Zeile 13: Dieser wird an den Browser gesendet, wobei angegeben wird, dass es sich um XML mit dem Typ MIME „text/xml“ handelt.
   </li>
 </ul>
 
 <p>Im Browser wird folgende Seite angezeigt:</p>
-<p><img src="images/10000000000002BE000000B7B494D346.png" width="491" height="128" style="width:13cm;height:3.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002BE000000B7B494D346.png" /></p>
-<p>Sehen wir uns die HTTP-Antwort des Servers in Chrome an:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002BE000000B7B494D346.png" width="491" height="128" style="display:inline-block; margin:4px;width:13cm;height:3.39cm;" class="odt-zoomable" data-zoom-src="images/10000000000002BE000000B7B494D346.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Sehen wir uns in Chrome die Antwort HTTP des Servers an:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
@@ -1411,19 +1392,20 @@
 <a id="__codelineno-4-12" name="__codelineno-4-12"></a>Content-Length: 176
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 3: gibt den Dokumenttyp an. Die in der Methode [Action02] festgelegten Attribute sind hier enthalten;
+  <li>Zeile 3: Legt die Art des Dokuments fest. Hier finden sich die in der Methode [Action02] festgelegten Attribute;
   </li>
   <li>Zeile 12: Die Größe des vom Server gesendeten Dokuments in Byte.
   </li>
 </ul>
 
-<p>Das vom Server gesendete Dokument ist dieses (Chrome-Screenshot):</p>
-<p><img src="images/10000000000002760000005B81C3C0C6.png" width="520" height="75" style="width:13.771cm;height:1.99cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002760000005B81C3C0C6.png" /></p>
-<p><a id="refheading58032676630786"></a></p>
+<p>Das vom Server gesendete Dokument lautet wie folgt (Kopie aus Chrome):</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002760000005B81C3C0C6.png" width="520" height="75" style="display:inline-block; margin:4px;width:13.771cm;height:1.988cm;" class="odt-zoomable" data-zoom-src="images/10000000000002760000005B81C3C0C6.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p><span id="refheading58032676630786" name="refheading58032676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="36-aktion-mit-einem-ergebnis-vom-typ-jsonresult">3.6. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [JsonResult]</span></h2>
-<p>Fügen wir die folgende Aktion zum [First]-Controller hinzu:</p>
+<p>Fügen wir dem Controller [First] die folgende Aktion hinzu:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action03</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion03</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">JsonResult</span><span style="color:#000000"> Action03()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">dynamic</span><span style="color:#000000"> personne = </span><span style="color:#0000ff">new</span><span style="color:#000000"> </span><span style="color:#2b91af">ExpandoObject</span><span style="color:#000000">();</span></span></span>
@@ -1434,19 +1416,20 @@
 </code></pre></div>
 
 <ul>
-  <li>Zeile 4: eine Variable vom Typ <i>„dynamic</i>“. Zur Laufzeit können einer solchen Variable beliebig Eigenschaften hinzugefügt werden. Die Eigenschaft wird gleichzeitig mit ihrer Initialisierung erstellt;
+  <li>Zeile 4: eine Variable vom Typ <i>dynamic</i>. Bei der Ausführung können einer solchen Variable beliebig Eigenschaften hinzugefügt werden. Die Eigenschaft wird gleichzeitig mit ihrer Initialisierung erstellt;
   </li>
-  <li>Zeilen 5–6: Wir initialisieren zwei Eigenschaften, <i>name </i>und <i>age</i>;
+  <li>Zeilen 5–6: Es werden zwei Eigenschaften initialisiert: <i>nom </i>und <i>age</i>;
   </li>
-  <li>Zeile 7: Gibt die JSON-Darstellung (JavaScript Object Notation) des Objekts zurück. JSON ermöglicht es, ein Objekt in eine Zeichenfolge zu serialisieren und umgekehrt eine Zeichenfolge in ein Objekt zu deserialisieren. Es ist eine Alternative zur XML-Serialisierung/Deserialisierung;
+  <li>Zeile 7: Die Darstellung JSON (JavaScript Object Notation) des Objekts wird zurückgegeben. Mit JSON lässt sich ein Objekt in eine Zeichenkette serialisieren und umgekehrt eine Zeichenkette in ein Objekt deserialisieren. Dies ist eine Alternative zur Serialisierung/Deserialisierung mit XML;
   </li>
-  <li>Zeile 2: Die Aktion gibt einen Typ [JsonResult] zurück. Dieser Typ kann nur für eine POST-Anfrage zurückgegeben werden. Wenn Sie ihn für eine GET-Methode zurückgeben möchten, müssen Sie den zweiten Parameter des Konstruktors der Json-Klasse (Zeile 7) auf <span style="color: #2b91af">JsonRequestBehavior</span><span style="color: #000000">.AllowGet </span>setzen.
+  <li>Zeile 2: Die Aktion gibt einen Typ [JsonResult] zurück. Dieser Typ kann nur bei einer Anfrage vom Typ POST zurückgegeben werden. Wenn man ihn für eine Methode GET zurückgeben möchte, muss man dem zweiten Parameter des Konstruktors der Klasse Json (Zeile 7) den Wert <span style="color: #2b91af">JsonRequestBehavior.AllowGet</span> übergeben.
   </li>
 </ul>
 
-<p>Wenn Sie die URL [/First/Action03] aufrufen, zeigt der Browser Folgendes an:</p>
-<p><img src="images/10000000000001DA000000766AC21245.png" width="332" height="83" style="width:8.781cm;height:2.185cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DA000000766AC21245.png" /></p>
-<p>Die HTTP-Antwort des Servers lautet wie folgt:</p>
+<p>Wenn man die Anfrage URL [/First/Action03] stellt, zeigt der Browser Folgendes an:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001DA000000766AC21245.png" width="332" height="83" style="display:inline-block; margin:4px;width:8.781cm;height:2.191cm;" class="odt-zoomable" data-zoom-src="images/10000000000001DA000000766AC21245.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Die Antwort des Servers lautet hingegen wie folgt:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-5-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-5-3"> 3</a></span>
@@ -1476,27 +1459,29 @@
 
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>[{&quot;Key&quot;:&quot;nom&quot;,&quot;Value&quot;:&quot;someone&quot;},{&quot;Key&quot;:&quot;age&quot;,&quot;Value&quot;:20}]
 </code></pre></div>
-<p>Das dynamische Element [person] wird von JSON als Array von Dictionaries betrachtet, wobei jedes Dictionary:</p>
+<p>Das dynamische Element [personne] wird von JSON als ein Array von Dictionaries angesehen, wobei jedes Dictionary:</p>
 <ul>
-  <li>einem Feld der Variablen [person] entspricht;
+  <li>einem Feld der Variablen [personne] entspricht;
   </li>
-  <li>zwei Schlüssel hat: „Key“ und „Value“. „Key“ hat den Feldnamen als zugehörigen Wert, und „Value“ hat den Wert des Feldes.
+  <li>zwei Schlüssel „Key“ und „Value“ hat. „Key“ ist mit dem Namen des Feldes verknüpft und „Value“ mit dem Wert des Feldes.
   </li>
 </ul>
-<p><a id="refheading58034676630786"></a></p>
-<h2 id="37-aktion-mit-einem-string-ergebnis">3.7. <span style="color: #4f81bd">Aktion mit einem [string]-Ergebnis</span></h2>
-<p>Fügen wir die folgende Aktion zum [First]-Controller hinzu:</p>
+
+<p><span id="refheading58034676630786" name="refheading58034676630786" class="odt-bookmark-anchor"></span></p>
+<h2 id="37-aktion-mit-einem-ergebnis-vom-typ-string">3.7. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [string]</span></h2>
+<p>Fügen wir dem Controller [First] die folgende Aktion hinzu:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action04</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion04</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">string</span><span style="color:#000000"> Action04()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;&lt;h3&gt;Contrôleur=First, Action=Action04&lt;/h3&gt;&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Wenn wir die URL [/First/Action04] in Chrome aufrufen, erhalten wir folgende Antwort:</p>
-<p><img src="images/100000000000016D000000769909198B.png" width="255" height="83" style="width:6.759cm;height:2.185cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016D000000769909198B.png" /></p>
-<p>Wir sehen, dass das &lt;h3&gt;-Tag interpretiert wurde. Schauen wir uns die HTTP-Antwort des Servers an:</p>
+<p>Wenn wir die Seite URL [/First/Action04] mit Chrome aufrufen, erhalten wir folgende Antwort:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000016D000000769909198B.png" width="255" height="83" style="display:inline-block; margin:4px;width:6.759cm;height:2.191cm;" class="odt-zoomable" data-zoom-src="images/100000000000016D000000769909198B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Man sieht, dass das Tag &lt;h3&gt; interpretiert wurde. Schauen wir uns die Antwort HTTP des Servers an:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-7-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-7-3"> 3</a></span>
@@ -1524,19 +1509,19 @@
 <p>und das folgende Dokument:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>&lt;h3&gt;Contrôleur=First, Action=Action04&lt;/h3&gt;
 </code></pre></div>
-<p>Wie in Zeile 3 zu sehen ist, hat der Server angegeben, dass er Text im HTML-Format sendet. Aus diesem Grund hat der Browser das &lt;h3&gt;-Tag interpretiert. Wenn Sie reinen Text senden möchten, ist es daher vorzuziehen, ein [ContentResult] anstelle eines [string] zurückzugeben. Mit [ContentResult] können wir den MIME-Typ „text/plain“ angeben, um zu signalisieren, dass wir unformatierten Text senden, den der Browser nicht zu interpretieren versucht.</p>
-<p><a id="refheading58036676630786"></a></p>
-<h2 id="38-aktion-mit-einem-emptyresult-typ">3.8. <span style="color: #4f81bd">Aktion mit einem [EmptyResult]-Typ</span></h2>
-<p>Betrachten Sie die folgende neue Aktion:</p>
+<p>In Zeile 3 ist zu sehen, dass der Server angegeben hat, Text im Format HTML zu senden. Deshalb hat der Browser das Tag &lt;h3&gt; interpretiert. Wenn man reinen Text senden möchte, ist es daher besser, ein [ContentResult] statt eines [string] zurückzugeben. Mit [ContentResult] können wir nämlich den Typ „text/plain“ angeben, um zu signalisieren, dass wir unformatierten Text senden, der somit vom Browser nicht interpretiert werden kann.</p>
+<p><span id="refheading58036676630786" name="refheading58036676630786" class="odt-bookmark-anchor"></span></p>
+<h2 id="38-aktion-mit-einem-ergebnis-vom-typ-emptyresult">3.8. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [EmptyResult]</span></h2>
+<p>Nehmen wir folgende neue Aktion:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action05</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion05</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">EmptyResult</span><span style="color:#000000"> Action05()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> </span><span style="color:#2b91af">EmptyResult</span><span style="color:#000000">();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Die Aktion gibt einfach einen Typ [EmptyResult] zurück. In diesem Fall sendet der Server eine leere Antwort an den Client, wie in der HTTP-Antwort zu sehen ist:</p>
+<p>Die Aktion gibt lediglich den Typ [EmptyResult] zurück. In diesem Fall sendet der Server eine leere Antwort an den Client, wie aus dessen Antwort HTTP hervorgeht:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1">1</a></span>
 <span class="normal"><a href="#__codelineno-9-2">2</a></span>
 <span class="normal"><a href="#__codelineno-9-3">3</a></span>
@@ -1556,26 +1541,29 @@
 <a id="__codelineno-9-9" name="__codelineno-9-9"></a>Content-Length: 0
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 9: Der Server teilt seinem Client mit, dass er ein leeres Dokument sendet.
+  <li>Zeile 9: Der Server teilt seinem Client mit, dass er ihm ein leeres Dokument sendet.
   </li>
 </ul>
-<p><a id="refheading58038676630786"></a></p>
+
+<p><span id="refheading58038676630786" name="refheading58038676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="39-aktion-mit-einem-ergebnis-vom-typ-redirectresult-1">3.9. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [RedirectResult] – 1</span></h2>
-<p>Betrachten Sie die folgende neue Aktion:</p>
+<p>Nehmen wir folgende neue Aktion:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action06</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion06</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">RedirectResult</span><span style="color:#000000"> Action06()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> </span><span style="color:#2b91af">RedirectResult</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;/First/Action05&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Die Aktion gibt einen Typ [RedirectResult] zurück. Dieser Typ ermöglicht es, eine Umleitungsanforderung an den Client an die im Konstruktor angegebene URL (Zeile 4) zu senden. Der Client sendet daraufhin eine neue GET-Anforderung an [/First/Action05]. Der Client stellt somit insgesamt zwei Anforderungen.</p>
+<p>Die Aktion gibt den Typ [RedirectResult] zurück. Dieser Typ ermöglicht es, dem Client einen Umleitungsbefehl zum Konstruktorparameter URL (Zeile 4) zu senden. Der Client sendet daraufhin eine neue Anfrage GET an [/First/Action05]. Der Client stellt somit insgesamt zwei Anfragen. </p>
 <p>Der Browser zeigt das Ergebnis der zweiten Anfrage an:</p>
-<p><img src="images/100000000000016E0000007EE49A70A7.png" width="256" height="88" style="width:6.78cm;height:2.334cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016E0000007EE49A70A7.png" /></p>
-<p>Sehen wir uns die HTTP-Antwort des Servers in Chrome an:</p>
-<p><img src="images/10000000000000A1000000C0DD2AF862.png" width="113" height="134" style="width:2.979cm;height:3.552cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000A1000000C0DD2AF862.png" /></p>
-<p>Oben sehen wir die beiden Anfragen des Browsers. Sehen wir uns die erste Anfrage [Action06] an. Die HTTP-Antwort des Servers lautet wie folgt:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000016E0000007EE49A70A7.png" width="256" height="88" style="display:inline-block; margin:4px;width:6.78cm;height:2.33cm;" class="odt-zoomable" data-zoom-src="images/100000000000016E0000007EE49A70A7.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Sehen wir uns die Antwort HTTP des Servers in Chrome an:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A1000000C0DD2AF862.png" width="113" height="135" style="display:inline-block; margin:4px;width:2.979cm;height:3.56cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A1000000C0DD2AF862.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Oben sind die beiden Anfragen des Browsers zu sehen. Sehen wir uns die erste Anfrage [Action06] an. Die Antwort HTTP des Servers lautet wie folgt:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-10-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-10-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-10-3"> 3</a></span>
@@ -1599,13 +1587,13 @@
 <a id="__codelineno-10-11" name="__codelineno-10-11"></a>Content-Length: 132
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 1: Der Server antwortete mit dem Statuscode 302 Found. Zuvor lautete der Code 200 OK, was bedeutet, dass das angeforderte Dokument gefunden wurde. Der Code 302 zeigt an, dass eine Weiterleitung angefordert wird. Die Weiterleitungs-URL wird in Zeile 4 angegeben. Diese stimmt mit der Weiterleitungs-URL überein, die wir im Aktionscode angegeben haben;
+  <li>Zeile 1: Der Server hat mit dem Statuscode 302 Found geantwortet. Zuvor lautete der Statuscode 200 OK, was bedeutet, dass das angeforderte Dokument gefunden wurde. Der Code 302 zeigt an, dass eine Weiterleitung angefordert wird. Die Weiterleitungsadresse ist in Zeile 4 angegeben. Dort finden wir die Weiterleitungsadresse, die wir im Aktionscode angegeben hatten;
   </li>
-  <li>Zeile 11: Der Server gibt an, dass er mit seiner HTTP-Antwort ein text/html-Dokument (Zeile 3) mit einer Größe von 132 Bytes (Zeile 11) sendet. Wenn wir die Antwort auf die [Action06]-Anfrage in Chrome untersuchen, ist sie erwartungsgemäß leer. Es gibt wahrscheinlich eine Erklärung dafür, aber ich weiß nicht, welche.
+  <li>Zeile 11: Der Server gibt an, dass er mit seiner Antwort „HTTP“ ein Dokument vom Typ „text/html“ (Zeile 3) mit einer Größe von 132 Byte (Zeile 11) sendet. Wenn man in Chrome die Antwort auf die Anfrage [Action06] untersucht, ist sie erwartungsgemäß leer. Es gibt wahrscheinlich eine Erklärung dafür, aber ich kenne sie nicht.
   </li>
 </ul>
 
-<p>Aufgrund der Weiterleitung sendet der Browser eine neue GET-Anfrage an die in Zeile 4 oben angegebene URL, wie in Chrome in Zeile 1 unten zu sehen ist:</p>
+<p>Aufgrund der Weiterleitung sendet der Browser eine neue Anfrage GET an die oben in Zeile 4 angegebene Adresse URL, wie in Chrome in Zeile 1 unten zu sehen ist:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-11-1">1</a></span>
 <span class="normal"><a href="#__codelineno-11-2">2</a></span>
 <span class="normal"><a href="#__codelineno-11-3">3</a></span>
@@ -1615,31 +1603,31 @@
 <span class="normal"><a href="#__codelineno-11-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1"></a><span class="n">GET</span> <span class="o">/</span><span class="n">First</span><span class="o">/</span><span class="n">Action05</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
 <a id="__codelineno-11-2" name="__codelineno-11-2"></a><span class="n">Host</span><span class="p">:</span> <span class="n">localhost</span><span class="p">:</span><span class="mi">49302</span>
 <a id="__codelineno-11-3" name="__codelineno-11-3"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
-<a id="__codelineno-11-4" name="__codelineno-11-4"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="mi">8</span>
 <a id="__codelineno-11-5" name="__codelineno-11-5"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">Mozilla</span><span class="o">/</span><span class="mf">5.0</span> <span class="p">(</span><span class="n">Windows</span> <span class="n">NT</span> <span class="mf">6.2</span><span class="p">;</span> <span class="n">WOW64</span><span class="p">)</span> <span class="n">AppleWebKit</span><span class="o">/</span><span class="mf">537.36</span> <span class="p">(</span><span class="n">KHTML</span><span class="p">,</span> <span class="n">like</span> <span class="n">Gecko</span><span class="p">)</span> <span class="n">Chrome</span><span class="o">/</span><span class="mf">29.0.1547.76</span> <span class="n">Safari</span><span class="o">/</span><span class="mf">537.36</span>
 <a id="__codelineno-11-6" name="__codelineno-11-6"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span><span class="n">deflate</span><span class="p">,</span><span class="n">sdch</span>
 <a id="__codelineno-11-7" name="__codelineno-11-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Language</span><span class="p">:</span> <span class="n">fr</span><span class="o">-</span><span class="n">FR</span><span class="p">,</span><span class="n">fr</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">en</span><span class="o">-</span><span class="n">US</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span><span class="n">en</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.4</span>
 </code></pre></div></td></tr></table></div>
-<p><a id="refheading58040676630786"></a></p>
+<p><span id="refheading58040676630786" name="refheading58040676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="310-aktion-mit-einem-ergebnis-vom-typ-redirectresult-2">3.10. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [RedirectResult] – 2</span></h2>
-<p>Betrachten Sie die folgende neue Aktion:</p>
+<p>Nehmen wir folgende neue Aktion:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action07</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion07</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">RedirectResult</span><span style="color:#000000"> Action07()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> </span><span style="color:#2b91af">RedirectResult</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;/First/Action05&quot;</span><span style="color:#000000">,</span><span style="color:#0000ff">true</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>In Zeile 4 haben wir dem Konstruktor von [RedirectResult] einen zweiten Parameter hinzugefügt. Es handelt sich um einen booleschen Wert, dessen Standardwert <em>„false“</em> ist. Wenn er auf <em>„true“</em> gesetzt wird, ändert er die an den Client gesendete HTTP-Antwort. Sie lautet dann:</p>
+<p>In Zeile 4 wurde dem Konstruktor vom Typ [RedirectResult] ein zweiter Parameter hinzugefügt. Es handelt sich um einen booleschen Wert, der standardmäßig auf <em>false</em> gesetzt ist. Wenn man ihn auf <em>true</em> setzt, ändert sich die an den Client gesendete Antwort HTTP. Sie lautet dann:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>HTTP/1.1 301 Moved Permanently
 </code></pre></div>
-<p>Somit lautet der an den Client gesendete Antwortcode nun <em>301 Moved Permanently</em>. Die Weiterleitung erfolgt wie zuvor, wir geben jedoch an, dass diese Weiterleitung dauerhaft ist. Dadurch können Suchmaschinen die alte URL in ihren Ergebnissen durch die neue ersetzen.</p>
-<p><a id="refheading58042676630786"></a></p>
+<p>Somit lautet der an den Client gesendete Antwortcode nun <em>301 Moved Permanently</em>. Die Weiterleitung erfolgt wie zuvor, es wird jedoch angegeben, dass diese Weiterleitung dauerhaft ist. Dadurch können Suchmaschinen in ihren Ergebnissen den alten Code URL durch den neuen ersetzen.</p>
+<p><span id="refheading58042676630786" name="refheading58042676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="311-aktion-mit-einem-ergebnis-vom-typ-redirecttorouteresult">3.11. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [RedirectToRouteResult]</span></h2>
-<p>Betrachten Sie die folgende neue Aktion:</p>
+<p>Nehmen wir folgende neue Aktion an:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action08</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion08</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">RedirectToRouteResult</span><span style="color:#000000"> Action08()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#0000ff">new</span><span style="color:#000000"> </span><span style="color:#2b91af">RedirectToRouteResult</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;Default&quot;</span><span style="color:#000000">,</span><span style="color:#0000ff">new</span><span style="color:#000000"> </span><span style="color:#2b91af">RouteValueDictionary</span><span style="color:#000000">(</span><span style="color:#0000ff">new</span><span style="color:#000000"> {controller=</span><span style="color:#a31515">&quot;First&quot;</span><span style="color:#000000">,action=</span><span style="color:#a31515">&quot;Action05&quot;</span><span style="color:#000000">}));</span></span></span>
@@ -1647,11 +1635,11 @@
 </code></pre></div>
 
 <ul>
-  <li>Zeile 2: Die Aktion gibt einen Typ [RedirectToRouteResult] zurück. Dieser Typ ermöglicht es, einen Client nicht wie zuvor über eine Zeichenfolge, sondern über eine Route zu einer bestimmten URL umzuleiten.
+  <li>Zeile 2: Die Aktion gibt einen Typ [RedirectToRouteResult] zurück. Dieser Typ ermöglicht es, einen Client zu einer URL umzuleiten, die nicht wie zuvor durch eine Zeichenkette, sondern durch eine Route angegeben wird.
   </li>
 </ul>
 
-<p>Routen werden in [App_Start/RouteConfig] definiert. Derzeit gibt es nur eine:</p>
+<p>Die Routen sind in [App_Start/RouteConfig] definiert. Derzeit gibt es nur eine:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">      routes.MapRoute(</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          name: </span><span style="color:#a31515">&quot;Default&quot;</span><span style="color:#000000">,</span></span></span>
@@ -1661,7 +1649,7 @@
 </code></pre></div>
 
 <ul>
-  <li>In Zeile 4 wird der Client angewiesen, zur Route mit dem Namen [Default] umzuleiten, wobei die Variable „controller“ auf „First“ und die Variable „action“ auf „Action05“ gesetzt ist. Das Routing-System generiert daraufhin die Umleitungs-URL <i>/First/Action05</i>. Dies wird in der HTTP-Antwort des Servers angezeigt:
+  <li>In Zeile 4 wird der Client angewiesen, sich mit der Variablen „controller=First“ und der Variablen „action=Action05“ an die Route mit dem Namen [Default] weiterzuleiten. Das Routing-System generiert daraufhin die Weiterleitung URL von <i>/First/Action05</i>. Dies geht aus der Antwort HTTP des Servers hervor:
   </li>
 </ul>
 
@@ -1690,14 +1678,15 @@
 <ul>
   <li>Zeile 1: die Weiterleitung;
   </li>
-  <li>Zeile 4: die vom URL-Routing-System generierte Weiterleitungs-URL.
+  <li>Zeile 4: Die vom Routing-System von URL generierte Umleitungsadresse.
   </li>
 </ul>
-<p><a id="refheading58044676630786"></a></p>
-<h2 id="312-aktion-mit-dem-ruckgabetyp-void">3.12. <span style="color: #4f81bd">Aktion mit dem Rückgabetyp [void]</span></h2>
-<p>Betrachten Sie die folgende neue Aktion:</p>
+
+<p><span id="refheading58044676630786" name="refheading58044676630786" class="odt-bookmark-anchor"></span></p>
+<h2 id="312-aktion-mit-einem-ergebnis-vom-typ-void">3.12. <span style="color: #4f81bd">Aktion mit einem Ergebnis vom Typ [void]</span></h2>
+<p>Nehmen wir folgende neue Aktion:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Action09</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// Aktion09</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">void</span><span style="color:#000000"> Action09()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">string</span><span style="color:#000000"> nom = Request.QueryString[</span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">] ?? </span><span style="color:#a31515">&quot;inconnu&quot;</span><span style="color:#000000">;</span></span></span>
@@ -1707,9 +1696,9 @@
 </code></pre></div>
 
 <ul>
-  <li>Zeile 2: Die Aktion gibt kein Ergebnis zurück. Sie schreibt direkt in den an den Client gesendeten Antwortstrom;
+  <li>Zeile 2: Die Aktion liefert kein Ergebnis. Sie schreibt selbst in den an den Client gesendeten Antwort-Stream;
   </li>
-  <li>Zeile 4: Wir rufen einen potenziellen Parameter namens [name] aus der Anfrage ab. Dieser ist über die [<b>Request</b>]-Eigenschaft der [Controller]-Klasse zugänglich, von der der [First]-Controller erbt. Der Parameter [name], der in der Form [/First/Action09?name=something] übergeben wird, ist in <b>Request.QueryString[&quot;name&quot;] </b>verfügbar. Die Syntax von Zeile 4 entspricht:
+  <li>Zeile 4: Ein eventueller Parameter namens [nom] wird aus der Anfrage abgerufen. Dieser ist über die Eigenschaft [Request] des Controllers [Controller] zugänglich, von dem der Controller [First] erbt. Der Parameter [nom], der in der Form [/First/Action09?nom=quelquechose] übergeben wird, ist in <b>Request.QueryString[&quot;nom&quot;]</b> verfügbar. Die Syntax von Zeile 4 entspricht folgendem:
   </li>
 </ul>
 
@@ -1719,18 +1708,18 @@
 <a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="o">}</span>
 </code></pre></div>
 <ul>
-  <li>Zeile 5: Die an den Client gesendete Antwort ist über die Eigenschaft [<b>Response</b>] der Klasse [Controller] zugänglich, von der der Controller [First] erbt;
+  <li>Zeile 5: Die an den Client gesendete Antwort ist über die Eigenschaft [Response] des Controllers [Controller] zugänglich, von dem der Controller [First] erbt;
   </li>
-  <li>Zeile 5: Wir setzen den HTTP-Header [Content-Type], der die Art des Dokuments angibt, das der Server an den Client senden wird. Hier bedeutet „text/plain“, dass es sich um reinen Text handelt, der vom Browser nicht interpretiert werden soll;
+  <li>Zeile 5: Es wird der Header HTTP [Content-Type] festgelegt, der die Art des Dokuments angibt, das der Server an den Client senden wird. Hier bedeutet „text/plain“, dass es sich um reinen Text handelt, der vom Browser nicht interpretiert werden soll;
   </li>
-  <li>Zeile 6: Wir schreiben eine Zeichenfolge in den Antworttext. Wir haben HTML-Tags eingefügt, die vom Browser nicht interpretiert werden sollten, da der Browser zuvor den HTTP-Header [Content-Type: text/plain] erhalten hat. Genau das wollen wir überprüfen.
+  <li>Zeile 6: In den Antwortstrom wird eine Zeichenkette geschrieben. Darin sind Tags HTML enthalten, die vom Browser nicht interpretiert werden dürfen, da dieser zuvor den Header HTTP [Content-Type : text/plain&quot;] erhalten hat. Genau das wollen wir überprüfen.
   </li>
 </ul>
 
-<p>Kompilieren wir das Projekt und rufen wir die URL [/First/Action09?name=someone ][1] und anschließend die URL [/First/Action09 ] [2] auf:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005FC000000F0C6E72D5F.png" width="680" height="107" style="display:inline-block; margin:4px;width:17.999cm;height:2.82cm;" class="odt-zoomable" data-zoom-src="images/10000000000005FC000000F0C6E72D5F.png" /></td></tr></table>
+<p>Kompilieren wir das Projekt und rufen wir zunächst die URL [/First/Action09?nom=someone ][1] und anschließend dieURL [/First/Action09 ] [2]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005FC000000F0C6E72D5F.png" width="680" height="107" style="display:inline-block; margin:4px;width:17.999cm;height:2.819cm;" class="odt-zoomable" data-zoom-src="images/10000000000005FC000000F0C6E72D5F.png" /></td></tr></table>
 
-<p>Sehen wir uns nun die HTTP-Antwort des Servers in Chrome an:</p>
+<p>Sehen wir uns nun in Chrome die Antwort HTTP vom Server an:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-15-1">1</a></span>
 <span class="normal"><a href="#__codelineno-15-2">2</a></span>
 <span class="normal"><a href="#__codelineno-15-3">3</a></span>
@@ -1742,70 +1731,73 @@
 <a id="__codelineno-15-5" name="__codelineno-15-5"></a>Content-Length: 144
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 3: Wir sehen den HTTP-Header, den wir selbst im Aktionscode gesetzt haben.
+  <li>Zeile 3: Hier finden wir den Header HTTP wieder, den wir selbst im Code der Aktion festgelegt hatten.
   </li>
 </ul>
-<p><a id="refheading58046676630786"></a></p>
+
+<p><span id="refheading58046676630786" name="refheading58046676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="313-ein-zweiter-controller">3.13. <span style="color: #4f81bd">Ein zweiter Controller</span></h2>
-<p>Erstellen wir einen zweiten Controller im Projekt. Wir folgen dabei der in Abschnitt 3.1 auf <a href="#refheading10128914791633"><u><span style="color: #0563c1">Seite 36</span></u></a> beschriebenen Methode. Wir nennen ihn [Second].</p>
-<p><img src="images/10000000000000C50000006F78BB882F.png" width="138" height="78" style="width:3.649cm;height:2.057cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C50000006F78BB882F.png" /></p>
-<p>Der generierte Code sieht wie folgt aus:</p>
+<p>Erstellen wir im Projekt einen zweiten Controller. Dabei gehen wir nach der in Abschnitt<a href="#refheading10128914791633"><u><span style="color: #0563c1"> 3.1</span></u></a>, Seite<a href="#refheading10128914791633"><u><span style="color: #0563c1"> 40</span></u></a>, beschriebenen Vorgehensweise vor. Wir nennen ihn [Second].</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000C50000006F78BB882F.png" width="138" height="77" style="display:inline-block; margin:4px;width:3.649cm;height:2.05cm;" class="odt-zoomable" data-zoom-src="images/10000000000000C50000006F78BB882F.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Der generierte Code lautet wie folgt:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01.Controllers</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">SecondController</span><span style="color:#000000"> : </span><span style="color:#2b91af">Controller</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">//</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// GET: /Second/</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// GET: /Sekunde/</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ActionResult</span><span style="color:#000000"> Index()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> View();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Ändern wir es wie folgt:</p>
+<p>Ändern wir ihn wie folgt:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Text;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span><span style="color:#000000"> System.Web.Mvc;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">namespace</span><span style="color:#000000"> Exemple_01.Controllers</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">SecondController</span><span style="color:#000000"> : </span><span style="color:#2b91af">Controller</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// /Second/Action01</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// /Sekunde/Aktion01</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ContentResult</span><span style="color:#000000"> Action01()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> Content(</span><span style="color:#a31515">&quot;Contrôleur=Second, Action=Action01&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;text/plain&quot;</span><span style="color:#000000">, </span><span style="color:#2b91af">Encoding</span><span style="color:#000000">.UTF8);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Rufen wir nun die URL [/Second/Action01] über einen Browser auf. Wir erhalten folgende Antwort:</p>
-<p><img src="images/10000000000001840000007C98FE446F.png" width="271" height="87" style="width:7.181cm;height:2.295cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001840000007C98FE446F.png" /></p>
-<p>Diese URL wurde mit einer HTTP-GET-Anfrage aufgerufen, wie aus den HTTP-Protokollen für die Anfrage in Chrome hervorgeht:</p>
+<p>Rufen wir dann den Code URL [/Second/Action01] mit einem Browser auf. Wir erhalten folgende Antwort:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001840000007C98FE446F.png" width="271" height="87" style="display:inline-block; margin:4px;width:7.181cm;height:2.3cm;" class="odt-zoomable" data-zoom-src="images/10000000000001840000007C98FE446F.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Dieser URL wurde mit einem Befehl HTTP GET angefordert, wie die Protokolle HTTP der Anfrage in Chrome zeigen:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>GET /Second/Action01 HTTP/1.1
 </code></pre></div>
-<p>Die URL kann auch über eine HTTP-POST-Anfrage aufgerufen werden. Um dies zu veranschaulichen, verwenden wir erneut die App [Advanced Rest Client]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005FB00000180482AEB96.png" width="680" height="171" style="display:inline-block; margin:4px;width:17.999cm;height:4.514cm;" class="odt-zoomable" data-zoom-src="images/10000000000005FB00000180482AEB96.png" /></td></tr></table>
+<p>URL kann ebenfalls mit den Befehlen HTTP und POST aufgerufen werden. Um dies zu veranschaulichen, verwenden wir erneut die Anwendung [Advanced Rest Client]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005FB00000180482AEB96.png" width="680" height="171" style="display:inline-block; margin:4px;width:17.999cm;height:4.514cm;" class="odt-zoomable" data-zoom-src="images/10000000000005FB00000180482AEB96.png" /></td></tr></table>
 
 <ul>
-  <li>Starten Sie in [1] die Anwendung (auf der Registerkarte [Applications] eines neuen Chrome-Tabs);
+  <li>In [1] starten wir die Anwendung (im Tab [Applications] eines neuen Chrome-Tabs);
   </li>
-  <li>Wählen Sie in [2] die Option [Request] aus;
+  <li>unter [2] wählen wir die Option [Request] aus;
   </li>
-  <li>Geben Sie in [3] die angeforderte URL an;
+  <li>unter [3] gibt man die gewünschte URL an;
   </li>
-  <li>Geben Sie in [4] an, dass die URL mit einer POST-Anfrage abgerufen werden soll;
+  <li>in [4] wird angegeben, dass die URL zusammen mit einer POST angefordert werden soll;
   </li>
 </ul>
 
-<p>Wir aktivieren die Chrome-Protokolle (STRG-I), um die HTTP-Antwort des Servers anzuzeigen. Wenn wir auf [Senden] klicken, um die vorherige Anfrage auszuführen, sieht der HTTP-Datenaustausch wie folgt aus:</p>
+<p>Die Chrome-Protokolle werden über (CTRL-I) aktiviert, um die Antwort HTTP vom Server zu erhalten. Wenn man [Send] als Folge der vorherigen Anfrage ausführt, sieht der Datenaustausch mit HTTP wie folgt aus:</p>
 <p>Der Browser sendet die folgende Anfrage:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-17-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-17-2"> 2</a></span>
@@ -1828,13 +1820,13 @@
 <a id="__codelineno-17-10" name="__codelineno-17-10"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Language</span><span class="p">:</span> <span class="n">fr</span><span class="o">-</span><span class="n">FR</span><span class="p">,</span><span class="n">fr</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">en</span><span class="o">-</span><span class="n">US</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span><span class="n">en</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.4</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 1: Die URL wird tatsächlich mit einem POST-Request angefordert;
+  <li>Zeile 1: URL wird tatsächlich mit einem POST angefordert;
   </li>
   <li>Zeile 4: Die Größe der gesendeten Elemente in Byte. Hier gibt es keine.
   </li>
 </ul>
 
-<p>Die HTTP-Antwort des Servers lautet wie folgt:</p>
+<p>Die Antwort HTTP des Servers lautet wie folgt:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-18-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-18-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-18-3"> 3</a></span>
@@ -1860,20 +1852,21 @@
 <a id="__codelineno-18-12" name="__codelineno-18-12"></a>Content-Length: 148
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 3: Der Server sendet ein unformatiertes (reines) Textdokument;
+  <li>Zeile 3: Der Server sendet ein unformatiertes Textdokument (plain);
   </li>
-  <li>Zeile 12: 148 Zeichen.
+  <li>Zeile 12: mit 148 Zeichen.
   </li>
 </ul>
 
 <p>Das gesendete Dokument lautet wie folgt:</p>
-<p><img src="images/10000000000001170000006643970F20.png" width="195" height="71" style="width:5.159cm;height:1.886cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001170000006643970F20.png" /></p>
-<p>Wir erhalten dasselbe Dokument wie bei der GET-Anfrage.</p>
-<p><a id="refheading58048676630786"></a></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001170000006643970F20.png" width="195" height="71" style="display:inline-block; margin:4px;width:5.159cm;height:1.891cm;" class="odt-zoomable" data-zoom-src="images/10000000000001170000006643970F20.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Man erhält dasselbe Dokument wie bei GET.</p>
+<p><span id="refheading58048676630786" name="refheading58048676630786" class="odt-bookmark-anchor"></span></p>
 <h2 id="314-nach-einem-attribut-gefilterte-aktion">3.14. <span style="color: #4f81bd">Nach einem Attribut gefilterte Aktion</span></h2>
 <p>Erstellen wir die folgende neue Aktion:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// /Second/Action02</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// /Sekunde/Aktion02</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    [</span><span style="color:#2b91af">HttpPost</span><span style="color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ContentResult</span><span style="color:#000000"> Action02()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
@@ -1881,12 +1874,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Die Aktion [Action02] ähnelt der Aktion [Action01], legt jedoch fest, dass sie nur über eine HTTP-POST-Anfrage zugänglich ist (Zeile 2). Es können weitere Attribute verwendet werden:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>HttpGet</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">bedient nur die GET-Anfrage</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>HttpHead</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">bedient nur die HEAD-Anfrage</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>HttpOptions</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">unterstützt nur den OPTIONS-Befehl</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>HttpPut</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">unterstützt nur den PUT-Befehl</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>HttpDelete</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">wird nur für den DELETE-Befehl verwendet</div></td></tr></table>
+<p>Die Aktion [Action02] entspricht der Aktion [Action01], es wird jedoch festgelegt, dass sie nur über den Befehl HTTP POST (Zeile 2) aufgerufen werden kann. Es können weitere Attribute verwendet werden:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>HttpGet</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">dient ausschließlich dem Befehl GET</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>HttpHead</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">gilt nur für den Befehl HEAD</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>HttpOptions</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">gilt nur für den Auftrag OPTIONS</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>HttpPut</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">gilt nur für den Auftrag PUT</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>HttpDelete</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">dient ausschließlich dem Befehl DELETE</div></td></tr></table>
 
-<p>Rufen wir die URL [/Second/Action02] direkt im Browser auf. Sie wird dann über einen GET-Befehl aufgerufen. Der Browser zeigt daraufhin die folgende Antwort an:</p>
-<p><img src="images/100000000000026900000132851B890B.png" width="432" height="214" style="width:11.419cm;height:5.664cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000026900000132851B890B.png" /></p>
-<p>Die HTTP-Antwort des Servers lautete wie folgt:</p>
+<p>Rufen wir URL [/Second/Action02] direkt im Browser auf. Es wird dann ein GET angefordert. Der Browser zeigt daraufhin folgende Antwort an:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000026900000132851B890B.png" width="432" height="214" style="display:inline-block; margin:4px;width:11.419cm;height:5.669cm;" class="odt-zoomable" data-zoom-src="images/100000000000026900000132851B890B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Die Antwort HTTP des Servers lautete wie folgt:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-19-1">1</a></span>
 <span class="normal"><a href="#__codelineno-19-2">2</a></span>
 <span class="normal"><a href="#__codelineno-19-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1"></a>HTTP/1.1 404 Not Found
@@ -1894,16 +1888,17 @@
 <a id="__codelineno-19-3" name="__codelineno-19-3"></a>Content-Length: 3807
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Zeile 1: Der HTTP-Code<b> 404 Nicht gefunden </b>zeigt an, dass der Server das angeforderte Dokument nicht finden konnte. Hier konnte die Aktion [Action02] die GET-Anfrage nicht verarbeiten, da sie nur POST-Anfragen verarbeitet;
+  <li>Zeile 1: Der Code HTTP<b> 404 Not Found </b>zeigt an, dass der Server das angeforderte Dokument nicht gefunden hat. Hier konnte die Aktion [Action02] die Anfrage GET nicht bedienen, da sie nur die Befehle POST bedient;
   </li>
   <li>Zeile 3: Die Größe des zurückgegebenen Dokuments. Dies ist die Seite, die vom Browser angezeigt wurde:
   </li>
 </ul>
 
-<p><img src="images/10000000000001AD000001572D04E269.png" width="300" height="240" style="width:7.939cm;height:6.348cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AD000001572D04E269.png" /></p>
-<p><a id="refheading58050676630786"></a></p>
-<h2 id="315-abrufen-von-elementen-aus-einer-route">3.15. <span style="color: #4f81bd">Abrufen von Elementen aus einer Route</span></h2>
-<p>In den beiden oben beschriebenen Aktionen haben wir etwa Folgendes geschrieben:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001AD000001572D04E269.png" width="300" height="240" style="display:inline-block; margin:4px;width:7.939cm;height:6.35cm;" class="odt-zoomable" data-zoom-src="images/10000000000001AD000001572D04E269.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p><span id="refheading58050676630786" name="refheading58050676630786" class="odt-bookmark-anchor"></span></p>
+<h2 id="315-elemente-einer-route-abrufen">3.15. <span style="color: #4f81bd">Elemente einer Route abrufen</span></h2>
+<p>In den beiden zuvor beschriebenen Aktionen wurde etwa Folgendes geschrieben:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ContentResult</span><span style="color:#000000"> Action02()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
@@ -1911,9 +1906,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>Die Namen des Controllers und der Aktion wurden fest in den Code geschrieben. Wenn wir diese Namen ändern, ist der Code nicht mehr korrekt. Wir können wie folgt auf den Controller und die Aktion zugreifen:</p>
+<p>Die Namen des Controllers und der Aktion waren fest im Code hinterlegt. Ändert man diese Namen, ist der Code nicht mehr korrekt. Man kann wie folgt auf den Controller und die Aktion zugreifen:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// /Second/Action03</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// /Sekunde/Aktion03</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">public</span><span style="color:#000000"> </span><span style="color:#2b91af">ContentResult</span><span style="color:#000000"> Action03()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">string</span><span style="color:#000000"> texte = </span><span style="color:#0000ff">string</span><span style="color:#000000">.Format(</span><span style="color:#a31515">&quot;Contrôleur={0}, Action={1}&quot;</span><span style="color:#000000">, RouteData.Values[</span><span style="color:#a31515">&quot;controller&quot;</span><span style="color:#000000">], RouteData.Values[</span><span style="color:#a31515">&quot;action&quot;</span><span style="color:#000000">]);</span></span></span>
@@ -1930,9 +1925,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content">);</span></span>
 </code></pre></div>
 
-<p>Zeile 3: Die drei Routenelemente können mit <strong>RouteData.Values[&quot;element&quot;]</strong> abgerufen werden<strong>,</strong> wobei <strong>element</strong> einer der Werte [controller, action, id] ist.</p>
-<p>Rufen wir die URL [http://localhost:49302/Second/Action03] auf:</p>
-<p><img src="images/100000000000018100000072F6504BF3.png" width="269" height="80" style="width:7.13cm;height:2.111cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018100000072F6504BF3.png" /></p>
+<p>Zeile 3: Die drei Elemente der Route lassen sich über <strong>RouteData.Values[&quot;élément&quot;]</strong> mit <strong>dem Element</strong> in [controller, action, id] abrufen.</p>
+<p>Rufen wir nun URL und [http://localhost:49302/Second/Action03] auf:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018100000072F6504BF3.png" width="269" height="80" style="display:inline-block; margin:4px;width:7.13cm;height:2.11cm;" class="odt-zoomable" data-zoom-src="images/100000000000018100000072F6504BF3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
 <p>Wir haben sowohl den Namen des Controllers als auch den Namen der Aktion erfolgreich abgerufen.</p>
 
 

@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -303,14 +305,14 @@
   
   
     <li class="md-nav__item">
-      <a href="einleitung.html" class="md-nav__link">
+      <a href="einfuhrung.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    1. Einleitung
+    1. Einführung
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ajaxifizierung-einer-aspnet-mvc-anwendung.html" class="md-nav__link">
+      <a href="ajax-umstellung-einer-anwendung-aspnet-mvc.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Ajaxifizierung einer ASP.NET-MVC-Anwendung
+    7. Ajax-Umstellung einer Anwendung ASP.NET MVC
   
 
     
@@ -623,45 +625,34 @@
   
 
 
-<p><a id="refheading1242412030931382"></a></p>
+<p><span id="refheading1242412030931382" name="refheading1242412030931382" class="odt-bookmark-anchor"></span></p>
 <h1 id="10-fazit">10. <span style="color: #365f91">Fazit</span></h1>
-<p><span style="color: #000000">Lassen Sie uns noch einmal zusammenfassen, was wir in diesem Dokument behandelt haben:</span></p>
-<p><span style="color: #000000"> </span></p>
+<p><span style="color: #000000">Fassen wir zusammen, was in diesem Dokument behandelt wurde:</span></p>
 <ul>
-  <li><span style="color: #000000">In den Kapiteln 1 bis 8 wurden uns die Grundlagen des ASP.NET MVC-Frameworks vorgestellt;</span>
+  <li><span style="color: #000000">In den Kapiteln 1 bis 8 wurden die Grundlagen des Frameworks ASP.NET MVC vorgestellt;</span>
   </li>
-  <li><span style="color: #000000">Kapitel 9 war einer Fallstudie gewidmet, die mit einer vereinfachten Architektur begann:</span>
+  <li><span style="color: #000000">Kapitel 9 war einer Fallstudie gewidmet, zunächst mit einer vereinfachten Architektur:</span>
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003EC00000168C00EE3B7.png" width="502" height="180" style="display:inline-block; margin:4px;width:13.282cm;height:4.763cm;" class="odt-zoomable" data-zoom-src="images/10000000000003EC00000168C00EE3B7.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003EC00000168C00EE3B7.png" width="502" height="180" style="display:inline-block; margin:4px;width:13.282cm;height:4.763cm;" class="odt-zoomable" data-zoom-src="images/10000000000003EC00000168C00EE3B7.png" /></td></tr></table>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Diese vereinfachte Architektur ermöglichte es uns, uns ausschließlich auf die [Web-]Schicht zu konzentrieren, und erleichterte zudem das Testen. Anschließend verwendeten wir die folgende komplexere Architektur:</span></p>
-<p><span style="color: #000000"> </span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000046900000180D87846F9.png" width="565" height="192" style="display:inline-block; margin:4px;width:14.937cm;height:5.08cm;" class="odt-zoomable" data-zoom-src="images/100000000000046900000180D87846F9.png" /></td></tr></table>
+<p><span style="color: #000000">Diese vereinfachte Architektur ermöglichte es uns, uns ausschließlich auf die [web]-Schicht zu konzentrieren, und erleichterte zudem die Tests. Anschließend haben wir die folgende, komplexere Architektur verwendet:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000046900000180D87846F9.png" width="565" height="192" style="display:inline-block; margin:4px;width:14.937cm;height:5.08cm;" class="odt-zoomable" data-zoom-src="images/100000000000046900000180D87846F9.png" /></td></tr></table>
 
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Wir stellten fest, dass die [Business]-, [DAO]- und [EF5]-Schichten die gesamte Anwendung erheblich komplexer machten, was im Nachhinein die Verwendung einer vereinfachten Architektur für die Entwicklung der [Web]-Schicht rechtfertigte.</span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Leser, die diese Fallstudie durchgearbeitet haben, sollten nun ein solides Verständnis von ASP.NET MVC und dem Konzept der Single-Page-Anwendung (SPA) erworben haben.</span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">Eine Sache fehlt in diesem Dokument jedoch ganz sicher: </span><strong><span style="color: #000000">Unit-Tests</span></strong><span style="color: #000000">. Diese hätten an verschiedenen Stellen durchgeführt werden müssen:</span></p>
+<p><span style="color: #000000">Wir konnten feststellen, dass die Schichten [métier], [DAO] und [EF5] der gesamten Anwendung erhebliche Komplexität verliehen, was im Nachhinein die Verwendung einer vereinfachten Architektur zur Entwicklung der Schicht [web] rechtfertigte.</span></p>
+<p><span style="color: #000000">Der Leser, der diese Fallstudie durchgearbeitet hat, sollte nun über fundierte Kenntnisse zu ASP.NET, MVC und dem Konzept der „Single-Page-Anwendung“ (APU) verfügen.</span></p>
+<p><span style="color: #000000">Eine Sache fehlt in diesem Dokument sicherlich: </span><strong>die Unit-Tests</strong><span style="color: #000000">. Diese hätten an verschiedenen Stellen durchgeführt werden müssen:</span></p>
 <ul>
-  <li><span style="color: #000000">Tests der [DAO]-Schicht;</span>
+  <li><span style="color: #000000">Tests der Schicht [DAO];</span>
   </li>
-  <li><span style="color: #000000">Tests der eigentlichen [Business]-Schicht;</span>
+  <li><span style="color: #000000">Tests der eigentlichen Schicht [métier];</span>
   </li>
-  <li><span style="color: #000000">Tests der Aktionen der [Web]-Schicht.</span>
+  <li><span style="color: #000000">Tests der Aktionen der Schicht [web].</span>
   </li>
 </ul>
 
-<p><span style="color: #000000"> </span></p>
-<p><strong><span style="color: #000000">Adam Freeman </span></strong><span style="color: #000000">betont in seinem bei </span><strong><span style="color: #000000">Apress</span></strong><span style="color: #000000"> erschienenen Buch </span><strong><span style="color: #000000">„Pro ASP.NET MVC</span></strong><span style="color: #000000"> 4“ zu Recht die Bedeutung dieser Tests. In seinem Buch finden sich zahlreiche Beispiele dafür.</span></p>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000"> </span></p>
+<p><strong>Adam Freeman</strong> betont <span style="color: #000000">in seinem Buch </span><strong>„Pro ASP.NET MVC</strong><span style="color: #000000"> 4“ (</span><strong>Apress-Verlag</strong><span style="color: #000000">) </span>zu Recht die Bedeutung dieser Tests. In seinem Buch finden sich zahlreiche Beispiele dafür.</p>
 <p><span style="color: #000000">Serge Tahé, November 2013</span></p>
 
 
